@@ -1,48 +1,34 @@
-# 🌱 Fresher CV Format Bangladesh — Easy CV BD | ফ্রেশার সিভি ফরম্যাট প্রথম চাকরি
+# Fresher CV Format Bangladesh — ফ্রেশার সিভি ফরম্যাট
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+Experience নেই মানে দেখানোর কিছু নেই, তা নয়। নতুন graduate-দের প্রথম চাকরির জন্য **skills-first, এক পৃষ্ঠার fresher CV** সবচেয়ে কার্যকর — যেখানে skill, education, internship ও project থাকে সবার আগে।
 
-**Fresher CV format for Bangladesh first job** by Easy CV BD — for new graduates with no experience: highlight education, internship, skills and projects.
+👉 **[Fresher CV format গাইড ও sample CV দেখুন](https://easycvbd.com/fresher-cv-format)** · [CV তৈরি করুন](https://easycvbd.com/resume)
 
-**Easy CV BD-এর বাংলাদেশের ফ্রেশার সিভি ফরম্যাট প্রথম চাকরির জন্য** — অভিজ্ঞতা ছাড়া নতুন গ্র্যাজুয়েটদের জন্য: শিক্ষা, ইন্টার্নশিপ, দক্ষতা ও প্রজেক্ট তুলে ধরুন।
+## Fresher CV-তে যা যা থাকবে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **নাম ও যোগাযোগ** — সচল mobile number ও professional email
+- **Career objective** — পদ ও কোম্পানির ধরন অনুযায়ী দুই লাইনে, প্রতিটি আবেদনে মানিয়ে লিখুন
+- **Education** — degree, প্রতিষ্ঠান, সাল ও CGPA/GPA পরিষ্কার table-এ
+- **Skill** — MS Word ও Excel, email ও internet, typing, design বা programming tool, বাংলা ও English দক্ষতা
+- **Internship ও project** — কোথায়, কখন, কী করেছেন এবং ফলাফল সংখ্যায়
+- **Training ও reference** — certificate-সহ short course, club বা স্বেচ্ছাসেবী ভূমিকা
 
-## 🔗 Links / লিংক
+## Interview পেতে টিপস
 
-| Item | Link |
-|---|---|
-| 👉 Live fresher CV format / লাইভ ফ্রেশার সিভি ফরম্যাট | https://easycvbd.com/fresher-cv-format |
-| 📄 CV maker / সিভি মেকার | https://easycvbd.com/resume |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- প্রতিটি আবেদন circular অনুযায়ী আলাদা করে সাজান — একই generic CV সব জায়গায় পাঠাবেন না
+- Project-কে কাজের মতো বর্ণনা করুন: কাজ, tool, আপনার ভূমিকা ও ফলাফল
+- এক পৃষ্ঠায় রাখুন; স্কুল পর্যায়ের বিস্তারিত তথ্য ও লম্বা শখের তালিকা বাদ দিন
+- Professional email ব্যবহার করুন এবং reference-দের আগে থেকে প্রস্তুত রাখুন
+- নিজের নাম ও পদের নামে PDF সংরক্ষণ করুন
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## সাধারণ প্রশ্ন
 
-| English | বাংলা |
-|---|---|
-| No-experience CV structure | অভিজ্ঞতা ছাড়া সিভি কাঠামো |
-| Education, internship & projects | শিক্ষা, ইন্টার্নশিপ ও প্রজেক্ট |
-| Skills & career objective | দক্ষতা ও ক্যারিয়ার অবজেক্টিভ |
-| One-page clean layout | এক পেজের পরিষ্কার লেআউট |
+**একদমই job experience না থাকলে কী লিখব?**
+Internship, thesis, part-time কাজ বা স্বেচ্ছাসেবী কাজের প্রমাণ সামনে রাখুন — প্রতিশ্রুতি নয়, প্রমাণই নিয়োগকর্তা দেখেন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+**Photo লাগবে কি?**
+সরকারি বা ব্যাংক circular-এ formal photo চাওয়া হয়। [Passport Photo Maker](https://easycvbd.com/tools/passport-size-crop.php) ও [Government Photo Resizer](https://easycvbd.com/tools/government-300x300-crop.php) দিয়ে সঠিক size-এ তৈরি করুন।
 
-1. 👉 Open the live format page. / লাইভ ফরম্যাট পেজ খুলুন।
-2. ✍️ Fill education, skills and internship/project. / শিক্ষা, দক্ষতা ও ইন্টার্নশিপ/প্রজেক্ট দিন।
-3. ✅ Keep it one page, check contact details, download. / এক পেজে রাখুন, যোগাযোগ দেখে ডাউনলোড করুন।
+---
 
-## 🖼️ Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-`fresher cv format bangladesh` · `fresher cv bd` · `ফ্রেশার সিভি ফরম্যাট` · `প্রথম চাকরির সিভি` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| No experience? | অভিজ্ঞতা না থাকলে? | ✅ Highlight education/skills/projects. / শিক্ষা/দক্ষতা/প্রজেক্ট তুলে ধরুন। |
-| One page? | এক পেজ? | ✅ Yes for freshers. / হ্যাঁ, ফ্রেশারদের জন্য। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — fresher CV format, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
